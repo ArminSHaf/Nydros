@@ -1,0 +1,18 @@
+2026-04-25 14:02:46 | 136_255_132_66.WaterFinder:INFO -> Starting WaterFinder instance for 136_255_132_66
+2026-04-25 14:02:46 | 136_255_132_66.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-25 14:03:33 | 136_255_132_66.WaterFinder:INFO -> Seeking for GFM flood in date: 2026-04-14
+2026-04-25 14:19:52 | 136_255_132_66.WaterFinder:INFO -> Starting WaterFinder instance for 136_255_132_66
+2026-04-25 14:19:52 | 136_255_132_66.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-25 14:20:37 | 136_255_132_66.WaterFinder:INFO -> Seeking for GFM flood in date: 2026-04-14
+2026-04-25 14:24:19 | 136_255_132_66.WaterFinder:INFO -> Starting WaterFinder instance for 136_255_132_66
+2026-04-25 14:24:20 | 136_255_132_66.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-25 14:25:03 | 136_255_132_66.WaterFinder:INFO -> Seeking for GFM flood in date: 2026-04-14
+2026-04-25 14:28:01 | 136_255_132_66.WaterFinder:INFO -> Starting WaterFinder instance for 136_255_132_66
+2026-04-25 14:28:02 | 136_255_132_66.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-25 14:28:45 | 136_255_132_66.WaterFinder:INFO -> Seeking for GFM flood in date: 2026-04-14
+2026-04-25 15:09:44 | 136_255_132_66.WaterFinder:INFO -> Starting WaterFinder instance for 136_255_132_66
+2026-04-25 15:09:45 | 136_255_132_66.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-25 15:10:30 | 136_255_132_66.WaterFinder:INFO -> Seeking for GFM flood in date: 2026-04-14
+2026-04-25 15:21:00 | 136_255_132_66.WaterFinder:INFO -> Starting WaterFinder instance for 136_255_132_66
+2026-04-25 15:21:00 | 136_255_132_66.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-25 15:21:46 | 136_255_132_66.WaterFinder:INFO -> Seeking for GFM flood in date: 2026-04-14

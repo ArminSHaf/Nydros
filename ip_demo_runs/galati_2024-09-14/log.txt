@@ -1,0 +1,3 @@
+2026-04-25 14:32:01 | galati_2024-09-14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024-09-14
+2026-04-25 14:32:02 | galati_2024-09-14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-25 14:32:45 | galati_2024-09-14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14

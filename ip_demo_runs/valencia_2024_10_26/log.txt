@@ -1,0 +1,63 @@
+2026-04-26 10:35:27 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 10:35:28 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:36:35 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 10:40:15 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 10:40:16 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:40:44 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 10:40:45 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:41:03 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 10:41:04 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 10:41:05 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:41:31 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 10:41:49 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 10:46:32 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 10:46:33 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:47:20 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 10:49:04 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 10:49:05 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:49:54 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 10:52:50 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 10:52:51 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:53:42 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 10:57:08 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 10:57:09 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:57:54 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 10:58:04 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 10:58:05 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:58:49 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 10:59:11 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 10:59:12 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:59:31 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 10:59:32 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:59:40 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 10:59:40 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 10:59:41 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:59:41 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:59:58 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 11:00:10 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 11:00:11 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:00:19 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 11:00:29 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 11:03:31 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 11:03:31 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:04:16 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 11:11:37 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 11:11:37 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:12:22 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 11:16:54 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 11:16:55 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:17:47 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 11:21:52 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 11:21:53 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:22:40 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 11:28:44 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 11:28:45 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:31:16 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 11:31:16 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:32:04 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 11:34:10 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 11:34:11 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:35:02 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26
+2026-04-26 11:47:19 | valencia_2024_10_26.WaterFinder:INFO -> Starting WaterFinder instance for valencia_2024_10_26
+2026-04-26 11:47:20 | valencia_2024_10_26.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:48:06 | valencia_2024_10_26.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-10-26

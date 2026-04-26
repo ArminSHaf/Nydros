@@ -1,0 +1,3 @@
+2026-04-25 14:27:11 | 202_89_4_222.WaterFinder:INFO -> Starting WaterFinder instance for 202_89_4_222
+2026-04-25 14:27:11 | 202_89_4_222.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-25 14:27:55 | 202_89_4_222.WaterFinder:INFO -> Seeking for GFM flood in date: 2026-04-15

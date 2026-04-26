@@ -1,0 +1,195 @@
+2026-04-25 23:12:06 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-25 23:12:07 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-25 23:13:00 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-25 23:14:28 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-25 23:14:28 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-25 23:15:14 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-25 23:20:43 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-25 23:20:44 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-25 23:21:31 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-25 23:31:52 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-25 23:31:53 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-25 23:32:39 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-25 23:33:14 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-25 23:33:15 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-25 23:33:58 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-25 23:44:14 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-25 23:44:15 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-25 23:45:02 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 00:01:59 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 00:02:00 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 00:02:49 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 00:06:47 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 00:06:48 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 00:07:33 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 00:09:12 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 00:09:13 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 00:09:59 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 00:10:45 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 00:10:46 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 00:11:30 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 00:15:09 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 00:15:10 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 00:15:56 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 00:17:45 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 00:17:46 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 00:18:32 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 00:23:58 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 00:23:59 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 00:24:45 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 00:27:21 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 00:27:22 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 00:28:08 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 00:34:13 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 00:34:13 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 00:35:01 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:08:55 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:08:56 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 01:09:48 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:11:27 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:11:27 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 01:12:13 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:15:33 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:15:34 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 01:16:19 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:20:38 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:20:39 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 01:21:25 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:23:44 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:23:45 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 01:24:31 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:26:24 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:26:24 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 01:27:10 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:29:36 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:29:36 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 01:30:21 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:30:45 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:30:46 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 01:30:51 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:30:52 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 01:31:34 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:31:37 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:33:01 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:33:02 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 01:33:46 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:34:59 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:35:00 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 01:35:44 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:42:27 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:42:28 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 01:43:15 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:49:10 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:49:11 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 01:49:56 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:54:12 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:54:13 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 01:54:47 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:54:48 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 01:54:59 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:55:32 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:57:10 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:57:11 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 01:57:56 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 01:59:48 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 01:59:49 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 02:00:33 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 02:02:58 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 02:02:59 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 02:03:44 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 02:09:12 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 02:09:14 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 02:09:59 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 02:15:36 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 02:15:37 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 02:16:24 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 02:19:41 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 02:19:42 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 02:20:27 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 02:22:59 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 02:23:00 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 02:23:49 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 02:35:45 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 02:35:47 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 02:36:37 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 02:45:35 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 02:45:36 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 02:46:23 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 10:35:27 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 10:35:28 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:36:35 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 10:46:28 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 10:46:29 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:47:19 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 10:49:03 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 10:49:04 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:49:54 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 10:52:49 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 10:52:50 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 10:53:42 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:00:08 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:00:09 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:00:54 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:01:56 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:01:56 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:02:41 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:09:45 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:09:46 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:10:16 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:10:16 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:10:17 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:10:17 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:10:32 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:11:35 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:11:36 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:16:52 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:16:53 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:17:46 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:23:53 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:23:54 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:24:40 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:34:09 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:34:10 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:35:02 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:35:23 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:35:24 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:36:09 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:37:21 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:37:22 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:38:06 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:43:12 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:43:13 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:43:29 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:43:30 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:43:44 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:43:45 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:44:02 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:44:37 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:44:38 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:45:23 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:47:51 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:47:52 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:48:37 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:49:01 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:49:02 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:49:46 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:52:53 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:52:54 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:53:40 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:53:56 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:53:56 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:53:57 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:53:57 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:53:59 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:54:00 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:54:54 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:54:57 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:54:57 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:55:26 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:55:27 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 11:56:12 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
+2026-04-26 11:59:26 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 11:59:27 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 12:00:39 | galati_2024_09_14.WaterFinder:INFO -> Starting WaterFinder instance for galati_2024_09_14
+2026-04-26 12:00:40 | galati_2024_09_14.WaterFinder:INFO -> Retrieving dates list for the AOI
+2026-04-26 12:01:26 | galati_2024_09_14.WaterFinder:INFO -> Seeking for GFM flood in date: 2024-09-14
