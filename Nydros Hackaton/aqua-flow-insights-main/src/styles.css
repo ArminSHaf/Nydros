@@ -1,0 +1,323 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Nydros — Apple-style design system.
+ * All tokens defined here as CSS variables, registered into Tailwind via @theme inline.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+
+  --color-water: var(--water);
+  --color-aqua: var(--aqua);
+  --color-river: var(--river);
+  --color-coral: var(--coral);
+  --color-amber: var(--amber);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+
+  --font-display:
+    "SF Pro Display", -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif;
+  --font-sans: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif;
+}
+
+:root {
+  --radius: 1rem;
+
+  /* Apple-light surface */
+  --background: oklch(0.985 0.005 240);
+  --foreground: oklch(0.18 0.03 250);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.03 250);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.03 250);
+  --primary: oklch(0.62 0.2 255); /* water blue #0A84FF */
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.96 0.01 240);
+  --secondary-foreground: oklch(0.2 0.03 250);
+  --muted: oklch(0.96 0.01 240);
+  --muted-foreground: oklch(0.55 0.02 250);
+  --accent: oklch(0.78 0.13 195); /* aqua #18C7B8 */
+  --accent-foreground: oklch(0.18 0.03 250);
+  --destructive: oklch(0.68 0.21 22);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.92 0.005 250);
+  --input: oklch(0.92 0.005 250);
+  --ring: oklch(0.62 0.2 255);
+
+  /* Brand */
+  --water: #0a84ff;
+  --water-deep: #004aad;
+  --aqua: #18c7b8;
+  --river: #0077b6;
+  --coral: #ff5a5f;
+  --amber: #ffb020;
+  --text-primary: #0b1220;
+  --text-secondary: #5b6675;
+
+  /* Glass */
+  --glass-light: rgba(255, 255, 255, 0.72);
+  --glass-light-strong: rgba(255, 255, 255, 0.86);
+  --glass-dark: rgba(8, 20, 36, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.5);
+
+  /* Shadows */
+  --shadow-glass:
+    0 1px 0 0 rgba(255, 255, 255, 0.6) inset, 0 8px 32px -8px rgba(11, 18, 32, 0.18),
+    0 2px 8px -2px rgba(11, 18, 32, 0.08);
+  --shadow-float: 0 12px 40px -12px rgba(11, 18, 32, 0.25), 0 4px 12px -4px rgba(11, 18, 32, 0.1);
+  --shadow-pill: 0 16px 48px -12px rgba(11, 18, 32, 0.28), 0 4px 16px -4px rgba(11, 18, 32, 0.1);
+
+  --gradient-water: linear-gradient(
+    180deg,
+    rgba(10, 132, 255, 0.25) 0%,
+    rgba(0, 74, 173, 0.55) 100%
+  );
+
+  /* Safe-area insets for mobile devices with notches/home indicators */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+}
+
+.dark {
+  --background: oklch(0.16 0.02 250);
+  --foreground: oklch(0.98 0.005 240);
+  --card: oklch(0.22 0.025 250);
+  --card-foreground: oklch(0.98 0.005 240);
+  --popover: oklch(0.22 0.025 250);
+  --popover-foreground: oklch(0.98 0.005 240);
+  --primary: oklch(0.7 0.2 255);
+  --primary-foreground: oklch(0.16 0.02 250);
+  --secondary: oklch(0.28 0.03 250);
+  --secondary-foreground: oklch(0.98 0.005 240);
+  --muted: oklch(0.28 0.03 250);
+  --muted-foreground: oklch(0.7 0.02 250);
+  --accent: oklch(0.78 0.13 195);
+  --accent-foreground: oklch(0.16 0.02 250);
+  --destructive: oklch(0.7 0.2 22);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 14%);
+  --ring: oklch(0.7 0.2 255);
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    border-color: var(--color-border);
+  }
+  html,
+  body,
+  #app {
+    height: 100%;
+    width: 100%;
+  }
+  body {
+    margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior: none;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+}
+
+.app-shell-viewport {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--background);
+}
+
+/* Glass utilities — light variant for modals/popovers on dimmed backgrounds */
+.glass {
+  background: var(--glass-light);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  backdrop-filter: saturate(180%) blur(24px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-glass);
+}
+.glass-strong {
+  background: var(--glass-light-strong);
+  -webkit-backdrop-filter: saturate(200%) blur(28px);
+  backdrop-filter: saturate(200%) blur(28px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-float);
+}
+.glass-pill {
+  background: var(--glass-light-strong);
+  -webkit-backdrop-filter: saturate(200%) blur(30px);
+  backdrop-filter: saturate(200%) blur(30px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-pill);
+}
+
+/* Dark glass — for floating UI sitting on top of satellite imagery (Apple Maps-like) */
+.glass-d {
+  background: rgba(14, 22, 38, 0.55);
+  -webkit-backdrop-filter: saturate(180%) blur(28px);
+  backdrop-filter: saturate(180%) blur(28px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    0 12px 40px -12px rgba(0, 0, 0, 0.45),
+    0 2px 8px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  color: #fff;
+}
+.glass-d-strong {
+  background: rgba(14, 22, 38, 0.72);
+  -webkit-backdrop-filter: saturate(200%) blur(32px);
+  backdrop-filter: saturate(200%) blur(32px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    0 18px 50px -12px rgba(0, 0, 0, 0.55),
+    0 4px 14px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+/* Map flourishes */
+.maplibregl-ctrl-attrib {
+  background: rgba(255, 255, 255, 0.6) !important;
+  font-size: 10px !important;
+}
+.maplibregl-ctrl-bottom-right,
+.maplibregl-ctrl-bottom-left {
+  z-index: 5 !important;
+}
+
+/* Animated dashed flow */
+@keyframes flow-dash {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+.flow-dash {
+  stroke-dasharray: 6 6;
+  animation: flow-dash 1.4s linear infinite;
+}
+
+/* Pulsing recharge marker */
+@keyframes pulse-soft {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.18);
+    opacity: 0.55;
+  }
+}
+.animate-pulse-soft {
+  animation: pulse-soft 2.4s ease-in-out infinite;
+}
+
+/* Flood edge shimmer */
+@keyframes flood-edge {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+.animate-flood-edge {
+  animation: flood-edge 3.2s ease-in-out infinite;
+}
+
+/* Real analysis dial sweep */
+@keyframes real-scan-sweep {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.real-scan-sweep {
+  background: conic-gradient(
+    from 92deg,
+    transparent 0deg,
+    rgba(24, 199, 184, 0.42) 74deg,
+    rgba(10, 132, 255, 0.72) 126deg,
+    transparent 196deg
+  );
+  mix-blend-mode: screen;
+  animation: real-scan-sweep 2.8s linear infinite;
+  opacity: 0.75;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .real-scan-sweep {
+    animation: none;
+    opacity: 0.22;
+  }
+}
+
+/* Number tabular */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbar (mobile metric capsule) */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Top bar gradient hairline */
+.glass-hairline {
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.62));
+  border-bottom: 1px solid rgba(11, 18, 32, 0.06);
+}

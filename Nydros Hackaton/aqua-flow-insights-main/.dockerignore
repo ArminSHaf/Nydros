@@ -1,0 +1,13 @@
+node_modules
+dist
+.tanstack
+.wrangler
+*.tar.gz
+.git
+venv
+.venv
+__pycache__
+*.pyc
+ip_demo_runs
+*.png
+fetching data

@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "properties": {"selected_s1_date": "2024-10-26", "prediction_method": "gfm_fallback", "estimated_water_km2": 0.0, "estimated_flood_km2": 0.0, "flood_peak_date": "2024-10-30"}, "features": []}

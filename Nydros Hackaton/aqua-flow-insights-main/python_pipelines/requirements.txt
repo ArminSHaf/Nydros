@@ -1,0 +1,50 @@
+# Core geospatial and raster stack
+# gdal (installed via apt-get in Dockerfile)
+geopandas
+rasterio
+rioxarray
+shapely
+pyproj
+
+# STAC / satellite access
+planetary-computer
+pystac
+pystac-client
+stackstac
+
+# Data and computation
+numpy
+pandas
+xarray
+scipy
+scikit-learn
+scikit-image>=0.24.0
+joblib
+
+# Visualization and mapping
+matplotlib
+contextily
+xyzservices
+
+# Flood Finder package dependencies
+owslib
+tqdm
+pyarrow
+netCDF4
+cfgrib
+eccodes
+notebook
+ipywidgets
+adjustText
+pypdf2
+img2pdf
+unidecode
+
+# HTTP and utilities used by local scripts
+requests
+python-dotenv
+python-dateutil
+
+# NOTE:
+# Install Sentinel1 Flood Finder separately with:
+#   python -m pip install --no-build-isolation git+https://github.com/cordmaur/Sentinel1-Flood-Finder.git@main
